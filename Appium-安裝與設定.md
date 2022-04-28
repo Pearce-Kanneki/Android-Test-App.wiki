@@ -1,7 +1,6 @@
 # Appium 安裝與設定
 
-appium官網. 
-網址: https://appium.io/
+appium官網網址: https://appium.io/
 
 ---
 
