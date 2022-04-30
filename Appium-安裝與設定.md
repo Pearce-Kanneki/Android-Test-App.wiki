@@ -93,3 +93,27 @@ export PATH=${PATH}$JAVA_HOME/bin
 > source ~/.bash_profile
 
 ps. 此指令會執行到關機,所以電腦重開機之後需要再次執行此程式，環境才不會跑掉.
+
+## 圖形化介面
+
+### Appium-Desktop
+#### 安裝
+
+到官網點擊Dowload Appium或是[點擊](https://github.com/appium/appium-desktop/releases/)此處點擊下載。
+
+當您運行它時，您可能會收到一些關於應用程序無法打開或未經 Apple 驗證或類似情況的錯誤。可參考[官方解決方法](https://github.com/appium/appium-desktop#installing-on-macos)。
+
+#### 設定與執行
+
+1. 開啟Appium Server GUI
+2. 開啟之後點擊Edit Conigurations(如下圖)
+3. 確認是否有設定**ANDROID_HOME**和**JAVA_HOME** <br>
+    配置路徑可參考**配置JAVA與Android環境變數**章節查詢路徑
+4. 配置完後儲存重啟
+5. 點擊Start Serer起動
+
+### Appium-Inspector
+
+用於移動應用程序等的GUI檢查器，由Appium 服務器提供支持。你可以使用它來檢查移動應用程序  
+
+[點擊](https://github.com/appium/appium-inspector/releases)下載工具，當您運行它時，您可能會收到一些關於應用程序無法打開或未經 Apple 驗證或類似情況的錯誤。可參考[官方解決方法](https://github.com/appium/appium-desktop#installing-on-macos)
